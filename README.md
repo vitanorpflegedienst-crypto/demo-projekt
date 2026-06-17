@@ -15,4 +15,4 @@ python greet.py
 
 ## Mitwirken
 
-Beiträge sind wilkommen! Bitte öffne einen Pull Request.
+Beiträge sind willkommen! Bitte öffne einen Pull Request.
